@@ -1,2 +1,2 @@
 def fact(n: int) -> int:
-    pass
+    return 0
